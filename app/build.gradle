@@ -4,6 +4,7 @@ plugins {
 }
 
 android {
+    
     namespace 'com.shadow.assistant'
     compileSdk 34
 
