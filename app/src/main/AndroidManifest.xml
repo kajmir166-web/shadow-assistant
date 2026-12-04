@@ -10,11 +10,8 @@
 
     <application
         android:allowBackup="false"
-<<<<<<< HEAD
         android:icon="@drawable/shadow_face"
         android:roundIcon="@drawable/shadow_face"
-=======
->>>>>>> fe4ef7e0f139e37a1c9997820d3e59ee87202886
         android:label="SHADOW"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar"
